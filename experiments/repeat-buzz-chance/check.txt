@@ -1,0 +1,3 @@
+minutes 392 returns 60 G+ +0.006497115 rotated +0.003069378 gates True
+placement p 0.07060 standard error 0.00181
+stopping worlds that pass the gates 42/500 unsupported 0

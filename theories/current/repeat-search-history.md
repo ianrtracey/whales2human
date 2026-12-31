@@ -4,6 +4,8 @@
 
 On the same four 2019 Norwegian tag pairs as [#5063](repeat-eligibility.md), a companion's repeat buzz improved the next-minute forecast by **1.86%** after adding the recipient's earlier regular-click history. A search train was already marked at the opening of the companion's cue minute in **33/38 returns after repeats and 17/22 after zeros**. The forecast lost its advantage when the right tag in each pair was moved 15 seconds later.
 
+> **Added 31 December 2026, [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM).** The advantage over rotations was judged against their mean. [Counted](repeat-buzz-chance.md), 7.1% of the allowed placements save as much or more. The rotation also favours the recorded marks when a buzz does nothing, because a return always ends a run.
+
 ## The same 392 minutes
 
 At the start of B's target minute, B had no marked buzz start in its previous three minutes. A's last eligible minute ended 35–85 seconds earlier. A had a start in one of the two minutes before that, and its cue was another start in the eligible minute. The acoustic history added to the original movement-and-buzz model measures B's regular-click starts, recency and annotated time during the three minutes before A's eligible minute began. C+ uses that history, and F+ also uses the original fixed repeat update. Each row is scored on a model fitted to the other three encounters. Losses are in nats per minute.

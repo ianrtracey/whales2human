@@ -13,6 +13,8 @@ log loss by **1.36%** across four Norwegian pairs. On the only pair with
 [strong evidence of staying close](../failed/norway-pair-separation.md),
 it made the forecast worse.
 
+> **Added 31 December 2026, [#PRNUM](https://github.com/DenisSergeevitch/whales2human/pull/PRNUM).** The advantage over rotations was judged against their mean. [Counted](repeat-buzz-chance.md), 9.8% of the allowed placements save as much or more. The rotation also favours the recorded marks when a buzz does nothing, because a return always ends a run.
+
 ## What the cue added
 
 At the start of B's minute, B was at least 20 m deep. We used the

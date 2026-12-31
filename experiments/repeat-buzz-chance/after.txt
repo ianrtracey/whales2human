@@ -1,0 +1,59 @@
+cue does nothing returns 42.3
+   all three gates 396/6000 = 6.6% (6.0 to 7.3)
+   placement p<=0.05 746/6000 = 12.4% (11.6 to 13.3)
+   placement p<=0.0705 1007/6000 = 16.8% (15.9 to 17.8)
+   p needed for 5% false alarms 0.017
+odds x1.5 returns 42.5
+   all three gates 182/1000 = 18.2% (15.9 to 20.7)
+   placement p<=0.05 251/1000 = 25.1% (22.5 to 27.9)
+   placement p<=0.0705 310/1000 = 31.0% (28.2 to 33.9)
+   p needed for 5% false alarms 0.006
+   found at that p 121/1000 = 12.1% (10.2 to 14.3)
+odds x3 returns 42.9
+   all three gates 529/1000 = 52.9% (49.8 to 56.0)
+   placement p<=0.05 488/1000 = 48.8% (45.7 to 51.9)
+   placement p<=0.0705 541/1000 = 54.1% (51.0 to 57.2)
+   p needed for 5% false alarms 0.001
+   found at that p 318/1000 = 31.8% (29.0 to 34.8)
+cue does nothing, 4 times the encounters returns 169.8
+   all three gates 7/400 = 1.8% (0.9 to 3.6)
+   placement p<=0.05 106/400 = 26.5% (22.4 to 31.0)
+   placement p<=0.0705 126/400 = 31.5% (27.1 to 36.2)
+   p needed for 5% false alarms 0.003
+odds x1.5, 4 times the encounters returns 169.0
+   all three gates 72/400 = 18.0% (14.5 to 22.1)
+   placement p<=0.05 219/400 = 54.8% (49.9 to 59.6)
+   placement p<=0.0705 243/400 = 60.8% (55.9 to 65.4)
+   p needed for 5% false alarms 0.001
+   found at that p 81/400 = 20.2% (16.6 to 24.5)
+cue does nothing, 8 times the encounters returns 337.9
+   all three gates 3/400 = 0.8% (0.3 to 2.2)
+   placement p<=0.05 183/400 = 45.8% (40.9 to 50.6)
+   placement p<=0.0705 204/400 = 51.0% (46.1 to 55.9)
+   p needed for 5% false alarms 0.002
+odds x1.5, 8 times the encounters returns 339.3
+   all three gates 51/400 = 12.8% (9.8 to 16.4)
+   placement p<=0.05 338/400 = 84.5% (80.6 to 87.7)
+   placement p<=0.0705 355/400 = 88.8% (85.3 to 91.5)
+   p needed for 5% false alarms 0.001
+   found at that p 152/400 = 38.0% (33.4 to 42.8)
+cue does nothing, 16 times the encounters returns 676.1
+   all three gates 0/400 = 0.0% (0.0 to 1.0)
+   placement p<=0.05 264/400 = 66.0% (61.2 to 70.5)
+   placement p<=0.0705 293/400 = 73.2% (68.7 to 77.4)
+   p needed for 5% false alarms 0.001
+odds x1.5, 16 times the encounters returns 678.3
+   all three gates 29/400 = 7.2% (5.1 to 10.2)
+   placement p<=0.05 395/400 = 98.8% (97.1 to 99.5)
+   placement p<=0.0705 398/400 = 99.5% (98.2 to 99.9)
+   p needed for 5% false alarms 0.001
+   found at that p 276/400 = 69.0% (64.3 to 73.3)
+cue does nothing, roster frozen, 8 times the encounters returns 479.2
+   all three gates 1/400 = 0.2% (0.0 to 1.4)
+   placement p<=0.05 38/400 = 9.5% (7.0 to 12.8)
+   placement p<=0.0705 51/400 = 12.8% (9.8 to 16.4)
+   p needed for 5% false alarms 0.020
+cue does nothing, stopping: mean gain -0.001391 rotated -0.002327 advantage +0.000936 (standard error 0.000028)
+   advantage >= .003428 329/3994 = 8.2% (7.4 to 9.1)   rotated gain >= .003069 244/3994 = 6.1% (5.4 to 6.9)
+cue does nothing, frozen: mean gain -0.001479 rotated -0.001724 advantage +0.000245 (standard error 0.000034)
+   advantage >= .003428 315/3993 = 7.9% (7.1 to 8.8)   rotated gain >= .003069 262/3993 = 6.6% (5.8 to 7.4)
